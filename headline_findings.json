@@ -1,0 +1,194 @@
+{
+  "phase_means": {
+    "Pre-Pandemic": {
+      "icu_occupancy_pct": 72.3,
+      "ed_4hr_pct": 81.1,
+      "elective_wait_weeks": 9.2,
+      "excess_mortality_per_100k": 0.1
+    },
+    "Acute Pandemic": {
+      "icu_occupancy_pct": 81.8,
+      "ed_4hr_pct": 77.4,
+      "elective_wait_weeks": 15.2,
+      "excess_mortality_per_100k": 22.5
+    },
+    "Recovery": {
+      "icu_occupancy_pct": 76.3,
+      "ed_4hr_pct": 65.1,
+      "elective_wait_weeks": 15.0,
+      "excess_mortality_per_100k": 19.8
+    },
+    "Post-Pandemic": {
+      "icu_occupancy_pct": 72.2,
+      "ed_4hr_pct": 70.3,
+      "elective_wait_weeks": 12.2,
+      "excess_mortality_per_100k": 10.3
+    }
+  },
+  "ed_worst_quarter": {
+    "quarter": "2022 Q3",
+    "ed_4hr_pct": 64.6
+  },
+  "countries_wait_recovered": {
+    "count": 5,
+    "of": 32,
+    "names": [
+      "Denmark",
+      "Finland",
+      "Germany",
+      "Norway",
+      "Sweden"
+    ]
+  },
+  "wait_gap_weeks_not_recovered_popweighted": 3.3,
+  "united_kingdom_wait": {
+    "pre": 8.0,
+    "post": 15.6,
+    "ratio": 1.96
+  },
+  "icu_rise_largest": {
+    "Egypt": 19.9,
+    "Nigeria": 18.4,
+    "Netherlands": 17.0
+  },
+  "icu_rise_smallest": {
+    "Australia": 0.5,
+    "New Zealand": 3.2,
+    "China": 3.5
+  },
+  "burnout_by_year": {
+    "2018": 58.1,
+    "2019": 60.1,
+    "2020": 65.5,
+    "2021": 69.2,
+    "2022": 72.3,
+    "2023": 67.6,
+    "2024": 63.7
+  },
+  "burnout_peak": {
+    "year": 2022,
+    "value": 72.3
+  },
+  "burnout_vacancy_corr": 0.58,
+  "regions_by_segment": {
+    "Resilient": 61,
+    "Hit hard, still stuck": 61,
+    "Mild hit, slow to normal": 45,
+    "Hit hard, bounced back": 45
+  },
+  "regions_recovered_by_measure": {
+    "elective_wait_within_10pct": 46,
+    "icu_within_3pts": 207,
+    "ed_4hr_within_3pts": 0,
+    "all_three": 0,
+    "of": 212
+  },
+  "ed_4hr_gap_vs_pre_pandemic_pts": {
+    "mean": 10.8,
+    "smallest_region_gap": 5.4
+  },
+  "top10_priority_regions": [
+    {
+      "region": "Austria Region 03",
+      "country": "Austria",
+      "priority": 87.5,
+      "strain": 100.0,
+      "recovery": 7.0
+    },
+    {
+      "region": "Austria Region 04",
+      "country": "Austria",
+      "priority": 86.8,
+      "strain": 99.2,
+      "recovery": 11.0
+    },
+    {
+      "region": "Egypt Region 02",
+      "country": "Egypt",
+      "priority": 86.4,
+      "strain": 91.9,
+      "recovery": 18.4
+    },
+    {
+      "region": "Egypt Region 01",
+      "country": "Egypt",
+      "priority": 86.0,
+      "strain": 99.8,
+      "recovery": 13.6
+    },
+    {
+      "region": "Austria Region 01",
+      "country": "Austria",
+      "priority": 84.5,
+      "strain": 92.2,
+      "recovery": 7.4
+    },
+    {
+      "region": "Austria Region 08",
+      "country": "Austria",
+      "priority": 80.5,
+      "strain": 96.3,
+      "recovery": 27.5
+    },
+    {
+      "region": "India Region 01",
+      "country": "India",
+      "priority": 79.1,
+      "strain": 87.4,
+      "recovery": 24.1
+    },
+    {
+      "region": "India Region 02",
+      "country": "India",
+      "priority": 77.5,
+      "strain": 92.2,
+      "recovery": 27.3
+    },
+    {
+      "region": "Rwanda Region 02",
+      "country": "Rwanda",
+      "priority": 77.1,
+      "strain": 93.3,
+      "recovery": 22.8
+    },
+    {
+      "region": "Ireland Region 06",
+      "country": "Ireland",
+      "priority": 76.9,
+      "strain": 78.7,
+      "recovery": 24.2
+    }
+  ],
+  "pattern_tests_region_level_r": {
+    "spend_vs_recovery_score": 0.21,
+    "beds_vs_strain_score": -0.25,
+    "burnout_vs_recovery_score": -0.16,
+    "resources_explain_outcomes_R2": 0.42
+  },
+  "elective_wait_by_income_group": {
+    "High income": {
+      "Pre-Pandemic": 8.6,
+      "Acute Pandemic": 14.4,
+      "Recovery": 14.1,
+      "Post-Pandemic": 11.5
+    },
+    "Low income": {
+      "Pre-Pandemic": 10.6,
+      "Acute Pandemic": 17.3,
+      "Recovery": 17.7,
+      "Post-Pandemic": 14.5
+    },
+    "Lower middle income": {
+      "Pre-Pandemic": 10.0,
+      "Acute Pandemic": 16.2,
+      "Recovery": 16.5,
+      "Post-Pandemic": 13.4
+    },
+    "Upper middle income": {
+      "Pre-Pandemic": 11.7,
+      "Acute Pandemic": 18.7,
+      "Recovery": 19.5,
+      "Post-Pandemic": 15.6
+    }
+  }
+}
