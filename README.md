@@ -1,6 +1,6 @@
 # Health Strain & Recovery Index
 
-**10Alytics Global Hackathon 2026 | Health track | Team: _[team name]_ | Members: _[name 1], [name 2], [name 3]_**
+**10Alytics Global Hackathon 2026 | Health track | Team: _[team match 318]_ | Members: _[Aminu Suweiba], [Turqan Cıraqaov]
 
 > All figures use the **simulated** case-study dataset (32 countries, 212 health system regions, 2018-2024). They are not real health system performance.
 
